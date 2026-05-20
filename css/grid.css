@@ -1,0 +1,225 @@
+body{
+    background-color: yellow;
+}
+h1{
+    color: steelblue;
+}
+  /* Punto de Quiebre para pantallas pequeñas con nombres XS */
+@media screen and (max-width: 255px){
+}
+    body{
+        background-color: yellow (249, 239, 50);
+    }
+    .xs-1{
+        width: 8.333%;
+    }
+    .xs-2{
+        width: 16.666%;
+    }
+    .xs-3{
+        width: 25%;
+    }
+    .xs-4{
+        width: 33.333%;
+    }
+    .xs-5{
+        width: 41.666%;
+    }
+    .xs-6{
+        width: 50%;
+    }
+    .xs-7{
+        width: 58.333%;
+    }
+    .xs-8{
+        width: 66.666%;
+    }
+    .xs-9{
+        width: 75%;
+    }
+    .xs-10{
+        width: 83.333%;
+    }
+    .xs-11{
+        width: 91.666%;
+    }
+    .xs-12{
+        width: 100%;
+    }
+    h1{
+        color: red;
+        border: 1px solid green;
+        border-radius: 5px;
+    }
+    /* Punto de Quiebre para pantallas pequeñas con nombres S */
+    @media screen and (min-width: 256px) and (max-width: 767px){
+        body{
+            background-color: blue;
+    }
+    .xs-1{
+        width: 8.333%;
+    }
+    .s-2{
+        width: 16.666%;
+    }
+    .s-3{
+        width: 25%;
+    }
+    .s-4{
+        width: 33.333%;
+    }
+    .s-5{
+        width: 41.666%;
+    }
+    .s-6{
+        width: 50%;
+    }
+    .s-7{
+        width: 58.333%;
+    }
+    .s-8{
+        width: 66.666%;
+    }
+    .s-9{
+        width: 75%;
+    }
+    .s-10{
+        width: 83.333%;
+    }
+    .s-11{
+        width: 91.666%;
+    }
+    .s-12{
+        width: 100%;
+    }
+        /* Punto de Quiebre para pantallas pequeñas con nombres M */
+    }
+    @media screen and (min-width: 768px) and (max-width: 1000px){
+        body{
+            background-color: red;
+    }
+    .xs-1{
+        width: 8.333%;
+    }
+    .m-2{
+        width: 16.666%;
+    }
+    .m-3{
+        width: 25%;
+    }
+    .m-4{
+        width: 33.333%;
+    }
+    .m-5{
+        width: 41.666%;
+    }
+    .m-6{
+        width: 50%;
+    }
+    .m-7{
+        width: 58.333%;
+    }
+    .m-8{
+        width: 66.666%;
+    }
+    .m-9{
+        width: 75%;
+    }
+    .m-10{
+        width: 83.333%;
+    }
+    .m-11{
+        width: 91.666%;
+    }
+    .m-12{
+        width: 100%;
+    }
+        /* Punto de Quiebre para pantallas pequeñas con nombres L */
+    }
+    @media screen and (min-width: 1001px) and (max-width: 1465px){
+        body{
+            background-color: violet;
+    }
+    .l-1{
+        width: 8.333%;
+    }
+    .l-2{
+        width: 16.666%;
+    }
+    .l-3{
+        width: 25%;
+    }
+    .l-4{
+        width: 33.333%;
+    }
+    .l-5{
+        width: 41.666%;
+    }
+    .l-6{
+        width: 50%;
+    }
+    .l-7{
+        width: 58.333%;
+    }
+    .l-8{
+        width: 66.666%;
+    }
+    .l-9{
+        width: 75%;
+    }
+    .l-10{
+        width: 83.333%;
+    }
+    .l-11{
+        width: 91.666%;
+    }
+    .l-12{
+        width: 100%;
+    }
+        /* Punto de Quiebre para pantallas pequeñas con nombres XL */
+    }
+    @media screen and (min-width: 1466px){
+        body{
+            background-color: green;
+        }
+    }
+    .xl-1{
+        width: 8.333%;
+    }
+    .xl-2{
+        width: 16.666%;
+    }
+    .xl-3{
+        width: 25%;
+    }
+    .xl-4{
+        width: 33.333%;
+    }
+    .xl-5{
+        width: 41.666%;
+    }
+    .xl-6{
+        width: 50%;
+    }
+    .xl-7{
+        width: 58.333%;
+    }
+    .xl-8{
+        width: 66.666%;
+    }
+    .xl-9{
+        width: 75%;
+    }
+    .xl-10{
+        width: 83.333%;
+    }
+    .xl-11{
+        width: 91.666%;
+    }
+    .xl-12{
+        width: 100%;
+    }
+    h1{
+        background-color: coral;
+        display: none;
+    }

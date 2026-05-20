@@ -1,0 +1,130 @@
+.encabezado{
+    border: 1px solid red;
+    background-color: burlywood;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    width: 99%;
+}
+.encabezado-imagen{
+    border: 1px solid blue;
+    width: 10%;
+}
+.encabezado-titulo{
+    
+    width: 50%;
+}
+.encabezado-menu{
+    
+    width:40%;
+}
+.encabezado-imagen-logo{
+    max-width: 100%;
+}
+.encabezado-menu-lista{
+    
+    display: flex;
+    justify-content: center;
+}
+.encabezado-menu-lista-item{
+    list-style: none;
+    margin: 5px;
+}
+.encabzado-menu-lista-item{
+    list-style: none;
+    margin: 5px;
+}
+.encabezado-menu-lista-item:hover{
+    border: 1px solid red;
+    background-color: aquamarine;
+   font-size: 20px;
+}
+.main-body{
+    border: 1px solid blue;
+    margin: 3px;
+}
+.main-body-section{
+    border: 1px solid rgb(0, 255, 140);
+    margin: 3px;
+    display: flex;
+}
+.main-body-section-titulo{
+  
+    margin: 3px;
+    width: 50%;
+}
+.main-body-section-parrafo{
+   
+    margin: 3px;
+    width: 50%;
+    text-align: justify;
+}
+
+.main-body-section2{
+    border: 1px solid red;
+    margin: 3px;
+    display: flex;
+}
+.main-body-section2-formato{
+    border: 1px solid yellowgreen;
+    margin: 3px;
+    width: 33.3%;
+}
+.main-body-section2-contenido{
+    border: 1px solid grey;
+    margin: 3px;
+    width: 33.3%;
+}
+.main-body-section2-listas{
+    border: 1px solid blueviolet;
+    margin: 3px;
+    width: 33.3%;
+}
+td{
+    border: 1px solid blue;
+}
+table{
+    border: 1px solid violet;
+    margin:auto;
+
+}
+tr{
+    border: 1px solid yellow;
+}
+td{
+    border: 1px solid magenta;
+    font-size: 20px;
+}
+td-desayuno{
+    justify-content: space-between;
+    display: flex;
+}
+body{
+    background-image: url(/img/logo.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    background-attachment: fixed;
+    margin-top: 150px;
+
+    font-size: 20px;
+    }
+
+.whatsapp{
+    width: 100px;
+    position: sticky;
+    top: 500px;
+    left: 2000px;
+    margin-right: auto;
+    text-align: right;
+    
+}
+img{
+    max-width: 100%;
+}
+.pie{
+    width: 50px;
+    border: 1px solid green;
+    font-size: 2em;
+}

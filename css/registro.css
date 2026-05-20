@@ -1,0 +1,83 @@
+body{
+    background-color: grey;
+}
+.registro{
+    border: 1px solid rgb(228, 18, 210);
+    border-radius: 3px;
+    background-color: rgb(22, 128, 214);
+    color: rgb(0, 3, 7);
+    width: 30%;
+    margin: auto;
+    padding: 15px;
+
+}
+legend{
+    font-size: medium;
+}
+
+article{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+label{
+    width: 140px;
+}
+
+input{
+    width: 100%;
+    padding: 5px;
+    border-radius: 3px;
+    border: none;
+}
+.botones1{
+    width: 60%;
+    display: flex;
+    justify-self: center;
+    margin-top: 10px;
+}
+.botom2{
+    margin-right: 10px;
+}
+body{
+    font-size: medium;
+}
+body{
+    background-color: chocolate;
+}
+.bodyregistro{
+    background-color: brown;
+}
+body{
+    background-color: green;
+
+}
+legend{
+    font-size: medium;
+}
+.titulo-formulario{
+    margin: 5px;
+    padding: 5px;
+
+    border-top: 5px solid red;
+    border-right: 5px dotted blue;
+    border-bottom: 5px double violet;
+    border-left: 5px dashed green;
+}
+.formulario{
+    box-shadow: 10px 10px 5px 5px black;
+    text-shadow: 5px 5px 20px blue;
+
+    background-color: red;
+    background-image: url(/img/logo.avif)
+}
+li{
+    margin-left: 20px;
+}
+body{
+     background-image: url(/img/logo.avif)
+     background-repeat: no repeat;
+    background-size: cover;
+
+}
